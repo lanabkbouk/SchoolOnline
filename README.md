@@ -53,6 +53,22 @@ Access the H2 database console at: `http://localhost:8080/h2-console`
 Once the application is running, access the Swagger UI at:
 `http://localhost:8080/swagger-ui.html`
 
+Git and GitHub Foundations Lab
+
+What I Learned
+
+- Forking and cloning repositories.
+- Creating and switching between Git branches.
+- Updating the .gitignore file.
+- Editing Markdown files.
+- Staging and committing changes.
+- Pushing branches to GitHub.
+- Creating and merging Pull Requests.
+
+Git Workflow
+
+Fork → Clone → Branch → Edit → Stage → Commit → Push → Pull Request → Merge
+
 ## Project Structure
 
 ```
